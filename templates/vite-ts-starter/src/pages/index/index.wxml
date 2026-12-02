@@ -1,0 +1,4 @@
+<view class="container">
+  <view class="title">欢迎使用小程序脚手架</view>
+  <view class="time">当前时间：{{currentTime}}</view>
+</view>
